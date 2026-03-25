@@ -1,0 +1,30 @@
+Wed Mar 25 02:05:44 2026
+Image: "PTSR_10x.jpg"; Resolution: 14720x15700;
+Threshold: 128; Erosion step: 10;
+Data type: int32;
+Threads per block: 16x16; Blocks per grid: 920x982
+Execution time: 21745.6032 ms;
+Wed Mar 25 02:06:14 2026
+Image: "PTSR_10x.jpg"; Resolution: 14720x15700;
+Threshold: 128; Erosion step: 10;
+Data type: int32;
+Threads per block: 16x16; Blocks per grid: 920x982
+Execution time: 21780.8708 ms;
+Wed Mar 25 02:06:43 2026
+Image: "PTSR_10x.jpg"; Resolution: 14720x15700;
+Threshold: 128; Erosion step: 10;
+Data type: int32;
+Threads per block: 16x16; Blocks per grid: 920x982
+Execution time: 21666.4346 ms;
+Wed Mar 25 02:07:12 2026
+Image: "PTSR_10x.jpg"; Resolution: 14720x15700;
+Threshold: 128; Erosion step: 10;
+Data type: int32;
+Threads per block: 16x16; Blocks per grid: 920x982
+Execution time: 21560.9096 ms;
+Wed Mar 25 02:07:42 2026
+Image: "PTSR_10x.jpg"; Resolution: 14720x15700;
+Threshold: 128; Erosion step: 10;
+Data type: int32;
+Threads per block: 16x16; Blocks per grid: 920x982
+Execution time: 21736.3217 ms;

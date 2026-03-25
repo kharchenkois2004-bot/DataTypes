@@ -1,0 +1,30 @@
+Wed Mar 25 02:13:05 2026
+Image: "Game_10x.png"; Resolution: 19200x10800;
+Threshold: 128; Erosion step: 10;
+Data type: float32;
+Threads per block: 16x16; Blocks per grid: 1200x675
+Execution time: 13910.4947 ms;
+Wed Mar 25 02:13:25 2026
+Image: "Game_10x.png"; Resolution: 19200x10800;
+Threshold: 128; Erosion step: 10;
+Data type: float32;
+Threads per block: 16x16; Blocks per grid: 1200x675
+Execution time: 13826.5225 ms;
+Wed Mar 25 02:13:44 2026
+Image: "Game_10x.png"; Resolution: 19200x10800;
+Threshold: 128; Erosion step: 10;
+Data type: float32;
+Threads per block: 16x16; Blocks per grid: 1200x675
+Execution time: 13867.7546 ms;
+Wed Mar 25 02:14:04 2026
+Image: "Game_10x.png"; Resolution: 19200x10800;
+Threshold: 128; Erosion step: 10;
+Data type: float32;
+Threads per block: 16x16; Blocks per grid: 1200x675
+Execution time: 13803.9269 ms;
+Wed Mar 25 02:14:23 2026
+Image: "Game_10x.png"; Resolution: 19200x10800;
+Threshold: 128; Erosion step: 10;
+Data type: float32;
+Threads per block: 16x16; Blocks per grid: 1200x675
+Execution time: 13853.6993 ms;

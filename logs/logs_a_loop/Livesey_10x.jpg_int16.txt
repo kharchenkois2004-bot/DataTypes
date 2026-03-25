@@ -1,0 +1,30 @@
+Wed Mar 25 01:55:55 2026
+Image: "Livesey_10x.jpg"; Resolution: 10800x9250;
+Threshold: 128; Erosion step: 10;
+Data type: int16;
+Threads per block: 16x16; Blocks per grid: 675x579
+Execution time: 905.8050 ms;
+Wed Mar 25 01:55:59 2026
+Image: "Livesey_10x.jpg"; Resolution: 10800x9250;
+Threshold: 128; Erosion step: 10;
+Data type: int16;
+Threads per block: 16x16; Blocks per grid: 675x579
+Execution time: 845.5096 ms;
+Wed Mar 25 01:56:02 2026
+Image: "Livesey_10x.jpg"; Resolution: 10800x9250;
+Threshold: 128; Erosion step: 10;
+Data type: int16;
+Threads per block: 16x16; Blocks per grid: 675x579
+Execution time: 837.5142 ms;
+Wed Mar 25 01:56:05 2026
+Image: "Livesey_10x.jpg"; Resolution: 10800x9250;
+Threshold: 128; Erosion step: 10;
+Data type: int16;
+Threads per block: 16x16; Blocks per grid: 675x579
+Execution time: 851.8880 ms;
+Wed Mar 25 01:56:09 2026
+Image: "Livesey_10x.jpg"; Resolution: 10800x9250;
+Threshold: 128; Erosion step: 10;
+Data type: int16;
+Threads per block: 16x16; Blocks per grid: 675x579
+Execution time: 865.3968 ms;

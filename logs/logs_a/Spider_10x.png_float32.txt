@@ -1,0 +1,6 @@
+Wed Mar 25 18:58:58 2026
+Image: "Spider_10x.png"; Resolution: 10240x7680;
+Threshold: 128; Erosion step: 10;
+Data type: float32;
+Threads per block: 16x16; Blocks per grid: 640x480
+Execution time: 871.8651 ms;

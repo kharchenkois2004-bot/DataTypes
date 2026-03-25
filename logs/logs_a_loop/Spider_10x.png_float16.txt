@@ -1,0 +1,30 @@
+Wed Mar 25 02:09:09 2026
+Image: "Spider_10x.png"; Resolution: 10240x7680;
+Threshold: 128; Erosion step: 10;
+Data type: float16;
+Threads per block: 16x16; Blocks per grid: 640x480
+Execution time: 907.8919 ms;
+Wed Mar 25 02:09:11 2026
+Image: "Spider_10x.png"; Resolution: 10240x7680;
+Threshold: 128; Erosion step: 10;
+Data type: float16;
+Threads per block: 16x16; Blocks per grid: 640x480
+Execution time: 635.7300 ms;
+Wed Mar 25 02:09:14 2026
+Image: "Spider_10x.png"; Resolution: 10240x7680;
+Threshold: 128; Erosion step: 10;
+Data type: float16;
+Threads per block: 16x16; Blocks per grid: 640x480
+Execution time: 676.6700 ms;
+Wed Mar 25 02:09:16 2026
+Image: "Spider_10x.png"; Resolution: 10240x7680;
+Threshold: 128; Erosion step: 10;
+Data type: float16;
+Threads per block: 16x16; Blocks per grid: 640x480
+Execution time: 631.8675 ms;
+Wed Mar 25 02:09:19 2026
+Image: "Spider_10x.png"; Resolution: 10240x7680;
+Threshold: 128; Erosion step: 10;
+Data type: float16;
+Threads per block: 16x16; Blocks per grid: 640x480
+Execution time: 668.4881 ms;

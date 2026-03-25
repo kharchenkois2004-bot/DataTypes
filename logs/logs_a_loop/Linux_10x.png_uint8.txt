@@ -1,0 +1,30 @@
+Wed Mar 25 01:48:25 2026
+Image: "Linux_10x.png"; Resolution: 10300x12250;
+Threshold: 128; Erosion step: 10;
+Data type: uint8;
+Threads per block: 16x16; Blocks per grid: 644x766
+Execution time: 938.1740 ms;
+Wed Mar 25 01:48:28 2026
+Image: "Linux_10x.png"; Resolution: 10300x12250;
+Threshold: 128; Erosion step: 10;
+Data type: uint8;
+Threads per block: 16x16; Blocks per grid: 644x766
+Execution time: 851.1370 ms;
+Wed Mar 25 01:48:31 2026
+Image: "Linux_10x.png"; Resolution: 10300x12250;
+Threshold: 128; Erosion step: 10;
+Data type: uint8;
+Threads per block: 16x16; Blocks per grid: 644x766
+Execution time: 902.6367 ms;
+Wed Mar 25 01:48:34 2026
+Image: "Linux_10x.png"; Resolution: 10300x12250;
+Threshold: 128; Erosion step: 10;
+Data type: uint8;
+Threads per block: 16x16; Blocks per grid: 644x766
+Execution time: 854.1120 ms;
+Wed Mar 25 01:48:37 2026
+Image: "Linux_10x.png"; Resolution: 10300x12250;
+Threshold: 128; Erosion step: 10;
+Data type: uint8;
+Threads per block: 16x16; Blocks per grid: 644x766
+Execution time: 866.6023 ms;
